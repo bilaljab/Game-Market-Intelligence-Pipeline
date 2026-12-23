@@ -83,7 +83,7 @@ The final stage was the creation of a two-page **Interactive Discovery Hub** wit
 ## 📁 Repository Structure
 ```bash
 ├── Data/               # Raw and Cleaned datasets (.csv)
-├── Scripts/            # Jupyter Notebooks (Pyhton)
+├── Scripts/            # Jupyter Notebooks (Python)
 ├── SQL/                # MySQL Schema exports & Analytical Queries
 ├── Dashboard/          # Power BI (.pbix) Interactive Project
 └── Screenshots/        # Visual documentation for the README
