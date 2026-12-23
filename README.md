@@ -95,7 +95,7 @@ The dataset used in this project is sourced from **Kaggle**:
 * **Dataset Name:** [Video Game Sales 2024](https://www.kaggle.com/datasets/asaniczka/video-game-sales-2024/data)
 * **Author:** [asaniczka](https://www.kaggle.com/asaniczka)
 * **Description:** This dataset contains comprehensive records of video game sales, ratings, and release dates up to 2024.
-* **Units:** Sales figures are millions of copies sold. The dollar signs and "revenue" labels in the dashboard screenshots are a labeling error.
+* **Units:** Sales figures are millions of copies sold, not revenue.
 
 
 ---
