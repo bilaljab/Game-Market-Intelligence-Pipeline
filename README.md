@@ -1,7 +1,7 @@
 # 🎮 Strategic Game Industry Analytics: A Complete Data Engineering & BI Pipeline
 
 ## 📌 Project Overview
-This project is an end-to-end data intelligence solution designed to analyze decades of video game market trends. By leveraging a modern data stack (**Python, MySQL, and Power BI**), I transformed a raw, unstructured dataset into a high-performance relational database and an interactive strategic dashboard. The project focuses on the correlation between critic quality and global revenue, providing actionable insights for market positioning.
+This project is an end-to-end data intelligence solution designed to analyze decades of video game market trends. By leveraging a modern data stack (**Python, MySQL, and Power BI**), I transformed a raw, unstructured dataset into a high-performance relational database and an interactive strategic dashboard. The project focuses on the correlation between critic scores and copies sold, providing actionable insights for market positioning.
 
 ## 🛠️ The Professional Tech Stack
 * **Data Engineering:** Python (Pandas, NumPy, SQLAlchemy, PyMySQL).
@@ -38,9 +38,9 @@ Once the data was hosted in the **MySQL Warehouse**, I moved from engineering to
 ### 2. Advanced Analytical Queries & Business Logic
 * **Dynamic Classification with `CASE` Statements:** I utilized `CASE` logic to create custom business categories, such as "Success Tiers" and platform groupings, allowing for a granular view that goes beyond raw data.
 * **Performance Benchmarking:** Developed sophisticated aggregations using `SUM()`, `AVG()`, and `COUNT()` to calculate:
-    * **Sales Efficiency:** Identifying which publishers generate the highest revenue *per title*.
-    * **Market Share Concentration:** Determining the revenue percentage owned by top-tier publishers.
-* **Quality-Revenue Correlation:** Wrote queries to "bucketize" `Critic_Scores`, providing the analytical foundation for the "Quality Multiplier" insight used in the final dashboard.
+    * **Sales Efficiency:** Identifying which publishers sell the most copies *per title*.
+    * **Market Share Concentration:** Determining the share of copies sold by top-tier publishers.
+* **Quality-Sales Correlation:** Wrote queries to "bucketize" `Critic_Scores`, providing the analytical foundation for the "Quality Multiplier" insight used in the final dashboard.
 * **Consistency Validation:** Ran cross-checks between regional sales (NA, JP, PAL) and Global totals within the SQL environment to ensure zero discrepancies before the visualization phase.
 
 ---
@@ -49,8 +49,8 @@ Once the data was hosted in the **MySQL Warehouse**, I moved from engineering to
 The final stage was the creation of a two-page **Interactive Discovery Hub** with a professional **Neon-Dark Theme**.
 
 ### 1. Dashboard Architecture & UX
-* **Summary Page (Executive View):** Real-time tracking of Global Revenue, Genre Market Share, and Console Lifecycles.
-* **Deep Dive Page (Analytical Core):** Utilizing **Scatter Plots** to visualize the "Quality vs. Revenue" correlation and **Matrix Heatmaps** to identify market gaps.
+* **Summary Page (Executive View):** Tracking of global sales, Genre Market Share, and Console Lifecycles.
+* **Deep Dive Page (Analytical Core):** Utilizing **Scatter Plots** to visualize the "Quality vs. Sales" correlation and **Matrix Heatmaps** to identify market gaps.
 
 ### 2. Advanced Analytics & Problem Solving
 * **Dynamic Axis Control:** After the SQL discovery, I utilized **Power Query** to hard-limit the data timeframe and converted the X-Axis to **Categorical**, ensuring a clean finish at the last verified data point (2018).
@@ -59,7 +59,7 @@ The final stage was the creation of a two-page **Interactive Discovery Hub** wit
 ---
 
 ## 📈 Key Business Insights (The "So What?")
-* **The Quality Multiplier:** My analysis proves that games with a Critic Score of **8.5+** generate significantly higher long-term revenue, proving that quality is the primary driver of market longevity.
+* **The Quality Multiplier:** Games with a Critic Score of **8.5+** sold about three times as many copies on average as lower-scoring games (1.64M against 0.56M). The correlation across the 4,123 scored releases is modest (0.28), so the score alone does not explain sales, and the data cannot show that it causes them.
 * **Platform Specialization:** Nintendo dominates the "Platformer" niche, while Sony and Microsoft show high-density competition in the "Action/Shooter" segments.
 * **Market Evolution:** Visualized the historical shift from Platformers (90s) to Action-Adventure dominance (2010s), providing context for future investment trends.
 
@@ -95,6 +95,7 @@ The dataset used in this project is sourced from **Kaggle**:
 * **Dataset Name:** [Video Game Sales 2024](https://www.kaggle.com/datasets/asaniczka/video-game-sales-2024/data)
 * **Author:** [asaniczka](https://www.kaggle.com/asaniczka)
 * **Description:** This dataset contains comprehensive records of video game sales, ratings, and release dates up to 2024.
+* **Units:** Sales figures are millions of copies sold. The dollar signs and "revenue" labels in the dashboard screenshots are a labeling error.
 
 
 ---
